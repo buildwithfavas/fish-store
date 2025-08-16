@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Seafood Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Homemade+Apple&family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slider-container">
+        <!-- Logo -->
+        <div class="logo"></div>
+
+        <!-- Menu Toggle -->
+        <div class="menu-toggle" id="menuToggle">
+            <span class="menu-text">menu</span>
+            <i class="material-icons menu-icon">menu</i>
+        </div>
+
+        <!-- Menu Panel -->
+        <div class="menu-panel" id="menuPanel">
+            <a href="#" class="menu-item">Home</a>
+            <a href="#" class="menu-item">About</a>
+            <a href="#" class="menu-item">Products</a>
+            <a href="#" class="menu-item">Contact</a>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- Slides -->
+        <div class="slide active" data-bg="linear-gradient(45deg, #ff6b35, #ff8e35)">
+            <div class="slide-content">
+                <div class="slide-left">
+                    <div class="slide-number">01</div>
+                    <div class="fish-type">Atlantic</div>
+                    <div class="fish-name">Salmon</div>
+                    <div class="fish-description">Our Atlantic Salmon is renowned for its rich flavor and tender texture, perfect for any gourmet dish.</div>
+                    <a href="#" class="order-btn">order now</a>
+                </div>
+                <div class="slide-right" style="background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="%23ff6b35"/><ellipse cx="200" cy="200" rx="150" ry="60" fill="%23ff8e35"/><ellipse cx="200" cy="200" rx="120" ry="40" fill="%23ffa35"/></svg>');">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23ff6b35'/><path d='M50 100 Q150 50 250 100 Q150 150 50 100' fill='%23ff8e35'/><circle cx='80' cy='100' r='3' fill='%23000'/></svg>" alt="Atlantic Salmon" class="fish-image">
+                </div>
+            </div>
+            <div class="info-toggle">
+                <div class="info-tag">click</div>
+                <div class="info-tag">the fish</div>
+                <div class="info-tag">to see</div>
+                <div class="info-tag">more info</div>
+            </div>
+            <div class="info-panel">
+                <div class="info-item">
+                    <div class="info-title">Size</div>
+                    <div class="info-text">Up to 150 cm (59 inches)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Weight</div>
+                    <div class="info-text">Up to 36 kg (79 lbs)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Nutritional Value</div>
+                    <div class="info-text">High in omega-3 fatty acids, protein, and vitamin D</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Best Cooking Methods</div>
+                    <div class="info-text">Grilling, baking, poaching</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" data-bg="linear-gradient(45deg, #4a90e2, #7bb3f0)">
+            <div class="slide-content">
+                <div class="slide-left">
+                    <div class="slide-number">02</div>
+                    <div class="fish-type">Pacific</div>
+                    <div class="fish-name">Halibut</div>
+                    <div class="fish-description">Enjoy the mild, sweet taste of our Pacific Halibut, ideal for grilling, baking, or pan-searing.</div>
+                    <a href="#" class="order-btn">order now</a>
+                </div>
+                <div class="slide-right" style="background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="%234a90e2"/><ellipse cx="200" cy="200" rx="180" ry="80" fill="%237bb3f0"/></svg>');">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 150'><rect width='300' height='150' fill='%234a90e2'/><ellipse cx='150' cy='75' rx='120' ry='50' fill='%237bb3f0'/><circle cx='100' cy='75' r='2' fill='%23000'/></svg>" alt="Pacific Halibut" class="fish-image">
+                </div>
+            </div>
+            <div class="info-toggle">
+                <div class="info-tag">click</div>
+                <div class="info-tag">the fish</div>
+                <div class="info-tag">to see</div>
+                <div class="info-tag">more info</div>
+            </div>
+            <div class="info-panel">
+                <div class="info-item">
+                    <div class="info-title">Size</div>
+                    <div class="info-text">Up to 267 cm (105 inches)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Weight</div>
+                    <div class="info-text">Up to 226 kg (500 lbs)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Nutritional Value</div>
+                    <div class="info-text">Low in fat, high in protein, selenium, and vitamins B6 and B12</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Best Cooking Methods</div>
+                    <div class="info-text">Grilling, baking, pan-searing</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" data-bg="linear-gradient(45deg, #e74c3c, #f39c12)">
+            <div class="slide-content">
+                <div class="slide-left">
+                    <div class="slide-number">03</div>
+                    <div class="fish-type">Yellowfin</div>
+                    <div class="fish-name">Tuna</div>
+                    <div class="fish-description">Our Yellowfin Tuna is a favorite for sushi and sashimi, prized for its firm texture and rich flavor.</div>
+                    <a href="#" class="order-btn">order now</a>
+                </div>
+                <div class="slide-right" style="background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="%23e74c3c"/><ellipse cx="200" cy="200" rx="160" ry="70" fill="%23f39c12"/></svg>');">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'><rect width='320' height='180' fill='%23e74c3c'/><path d='M40 90 Q160 40 280 90 Q160 140 40 90' fill='%23f39c12'/><circle cx='80' cy='90' r='3' fill='%23000'/></svg>" alt="Yellowfin Tuna" class="fish-image">
+                </div>
+            </div>
+            <div class="info-toggle">
+                <div class="info-tag">click</div>
+                <div class="info-tag">the fish</div>
+                <div class="info-tag">to see</div>
+                <div class="info-tag">more info</div>
+            </div>
+            <div class="info-panel">
+                <div class="info-item">
+                    <div class="info-title">Size</div>
+                    <div class="info-text">Up to 239 cm (94 inches)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Weight</div>
+                    <div class="info-text">Up to 200 kg (441 lbs)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Nutritional Value</div>
+                    <div class="info-text">Rich in protein, omega-3 fatty acids, and vitamin B12</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Best Cooking Methods</div>
+                    <div class="info-text">Sushi, sashimi, searing</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn" id="prevBtn">prev</button>
+            <span class="nav-separator">/</span>
+            <button class="nav-btn" id="nextBtn">next</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

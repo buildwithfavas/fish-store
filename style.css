@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Epilogue', sans-serif;
+    background: #001226;
+    overflow-x: hidden;
+}
+
+.slider-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.8s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.slide.prev {
+    transform: translateX(-100%);
+}
+
+.slide-content {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.slide-left {
+    width: 50%;
+    background: #f0ecdb;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="texture" patternUnits="userSpaceOnUse" width="10" height="10"><rect width="10" height="10" fill="%23f0ecdb"/><circle cx="5" cy="5" r="1" fill="%23dbcfb8" opacity="0.3"/></pattern></defs><rect width="100" height="100" fill="url(%23texture)"/></svg>');
+    padding: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.slide-right {
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-number {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 54px;
+    color: rgba(219, 207, 184, 0.7);
+    margin-bottom: 117px;
+    letter-spacing: -4.5px;
+}
+
+.fish-type {
+    font-family: 'Homemade Apple', cursive;
+    font-size: 54px;
+    color: #f46100;
+    margin-bottom: 27px;
+}
+
+.fish-name {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 117px;
+    color: #008ca8;
+    line-height: 117px;
+    letter-spacing: -4.5px;
+    margin-bottom: 27px;
+}
+
+.fish-description {
+    font-size: 16px;
+    color: #727272;
+    line-height: 27px;
+    margin-bottom: 27px;
+    font-weight: 500;
+}
+
+.order-btn {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 13px;
+    color: #f0ecdb;
+    background: #f46100;
+    border: none;
+    padding: 0 36px;
+    height: 59px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-decoration: none;
+    line-height: 59px;
+    text-align: center;
+}
+
+.order-btn:hover {
+    background: #d54900;
+    transform: translateY(-2px);
+}
+
+.fish-image {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    transition: all 0.5s ease;
+}
+
+.fish-image:hover {
+    transform: scale(1.05);
+}
+
+.info-panel {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 38, 58, 0.3);
+    backdrop-filter: blur(5px);
+    border-radius: 50px;
+    padding: 20px;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.info-panel.active {
+    opacity: 1;
+    right: 70px;
+}
+
+.info-item {
+    margin-bottom: 27px;
+}
+
+.info-title {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 22px;
+    color: #f46100;
+    margin-bottom: 9px;
+}
+
+.info-text {
+    font-size: 16px;
+    color: #727272;
+    line-height: 27px;
+    font-weight: 500;
+}
+
+.navigation {
+    position: absolute;
+    bottom: 54px;
+    right: 54px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-btn {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 18px;
+    color: #f0ecdb;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    color: #f46100;
+}
+
+.nav-separator {
+    font-family: 'Epilogue', sans-serif;
+    font-size: 25px;
+    color: #f46100;
+    font-weight: 500;
+}
+
+.info-toggle {
+    position: absolute;
+    right: 70px;
+    top: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.info-tag {
+    background: rgba(0, 38, 58, 0.3);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50px;
+    padding: 2px 10px;
+    font-family: 'Epilogue', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f0ecdb;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.info-tag:hover {
+    background: rgba(0, 38, 58, 0.5);
+    transform: translateX(-5px);
+}
+
+.menu-toggle {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    z-index: 1000;
+    background: #f0ecdb;
+    border-radius: 50px;
+    padding: 0 15px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-text {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 18px;
+    color: #008ca8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-right: 10px;
+}
+
+.menu-icon {
+    color: #f46100;
+    transition: all 0.3s ease;
+}
+
+.menu-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 50%;
+    height: 100vh;
+    background: #008ca8;
+    transform: translateX(100%);
+    transition: all 0.5s ease;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 50px;
+}
+
+.menu-panel.active {
+    transform: translateX(0);
+}
+
+.menu-item {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 33px;
+    color: #f0ecdb;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+    color: #f46100;
+    transform: translateX(-10px);
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.social-link {
+    color: #f0ecdb;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    color: #f46100;
+    transform: scale(1.2);
+}
+
+.logo {
+    position: absolute;
+    top: 36px;
+    left: 72px;
+    width: 152px;
+    height: 36px;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 36"><text x="0" y="25" font-family="Dela Gothic One" font-size="20" fill="%23008ca8">FRESH FISH</text></svg>');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+    .slide-content {
+        flex-direction: column;
+    }
+
+    .slide-left,
+    .slide-right {
+        width: 100%;
+        height: 50%;
+    }
+
+    .slide-left {
+        padding: 40px;
+    }
+
+    .fish-name {
+        font-size: 60px;
+    }
+
+    .menu-panel {
+        width: 100%;
+    }
+}
